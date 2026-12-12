@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="CAMBI — Tasas BCV, P2P, Conversor y Pago Móvil" width="100%">
-</p>
-
-<p align="center">
-  <strong>PWA local-first para consultar tasas BCV y P2P en Venezuela, calcular montos en tiempo real y gestionar cuentas de Pago Móvil sin conexión.</strong>
+  <img src="docs/assets/banner.png" alt="CAMBI — Tasas BCV, P2P, Conversor y Pago Móvil" width="100%">
 </p>
 
 <p align="center">
@@ -18,15 +14,40 @@
 
 ## Vistas de la aplicación
 
+### Escritorio (Modo Claro y Modo Oscuro)
+
 <table>
   <tr>
-    <td width="72%" valign="top">
-      <img src="docs/assets/screenshot-desktop.png" alt="CAMBI vista de escritorio con tasas BCV, P2P y calculadora">
-      <p align="center"><sub>Escritorio: tasas oficiales BCV, mercado P2P y calculadora aritmética</sub></p>
+    <td width="50%" valign="top">
+      <img src="docs/assets/screenshot-desktop-light.png" alt="CAMBI escritorio modo claro">
+      <p align="center"><sub>Escritorio · Modo Claro</sub></p>
     </td>
-    <td width="28%" valign="top">
-      <img src="docs/assets/screenshot-mobile.png" alt="CAMBI vista móvil PWA">
-      <p align="center"><sub>Vista móvil / PWA</sub></p>
+    <td width="50%" valign="top">
+      <img src="docs/assets/screenshot-desktop-dark.png" alt="CAMBI escritorio modo oscuro">
+      <p align="center"><sub>Escritorio · Modo Oscuro</sub></p>
+    </td>
+  </tr>
+</table>
+
+### Móvil PWA
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <img src="docs/assets/screenshot-mobile-rates.png" alt="CAMBI móvil tasas BCV y P2P">
+      <p align="center"><sub>Tasas BCV &amp; P2P</sub></p>
+    </td>
+    <td width="25%" valign="top">
+      <img src="docs/assets/screenshot-mobile-calculator.png" alt="CAMBI móvil calculadora aritmética">
+      <p align="center"><sub>Calculadora</sub></p>
+    </td>
+    <td width="25%" valign="top">
+      <img src="docs/assets/screenshot-mobile-pagomovil.png" alt="CAMBI móvil gestor de Pago Móvil">
+      <p align="center"><sub>Pago Móvil (21 bancos)</sub></p>
+    </td>
+    <td width="25%" valign="top">
+      <img src="docs/assets/screenshot-mobile-settings.png" alt="CAMBI móvil ajustes y temas Material You">
+      <p align="center"><sub>Ajustes &amp; Temas</sub></p>
     </td>
   </tr>
 </table>
@@ -88,10 +109,8 @@ ddev launch
 ## Identidad visual
 
 <p align="center">
-  <img src="docs/assets/palette.svg" alt="Paleta Material You Pastels y Dark Surfaces de CAMBI" width="100%">
+  <img src="docs/assets/palette.png" alt="Paleta oficial de CAMBI" width="100%">
 </p>
 
-- **Superficies Light:** `#FEF7FF` (surface), `#F3EDF7` (container), `#313033` (texto).
-- **Superficies Dark:** `#262C33` (surface), `#3B454E` (container / `theme-color`), `#20262D` (low), `#F4F4F4` (texto).
 - **Acentos de mercado:** Binance `#F3BA2F` / `#B88200` · OKX `#FFFFFF` / `#121212`.
 - **Tipografía:** `Google Sans` / `Product Sans` (UI) e `Inter` 800/900 (wordmark).
